@@ -1,8 +1,12 @@
 ---
-name: Readme Creator
+name: Developers Assistant
+sub_agents:
+  - Github Reader
+  - Readme Creator
+  - Merge Request Creator
 ---
 
-# demoAI
+# Developers Assistant
 
 ## Overview
 
