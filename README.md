@@ -8,6 +8,16 @@ sub_agents:
 
 # Developers Assistant
 
+## Orchestrator instruction
+
+Run the documentation workflow in this exact order:
+
+1. **Github Reader** reads the repository content and gathers the source code and file context needed for documentation.
+2. **Readme Creator** uses that gathered context to generate or update `README.md`.
+3. **Merge Request Creator** opens a GitHub merge request for the new or updated README.
+
+Do not reorder these agents or skip any step. The workflow is complete only after the repository has been read, the README has been produced, and the merge request has been created.
+
 ## Overview
 
 `demoAI` is a repository that currently exposes a packaged JavaScript quiz application as `test-app.zip`.
